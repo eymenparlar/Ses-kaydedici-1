@@ -1,0 +1,1 @@
+Ses KAYDEDİCİ PROTOTİP 1
